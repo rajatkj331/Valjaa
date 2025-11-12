@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Knight Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- custom fix: make team photos uniform -->
+  <style>
+    /* pastikan wadah gambar tim punya tinggi tetap dan overflow tersembunyi */
+    .team .pic {
+      height: 260px; /* sesuaikan angka jika mau lebih besar/kecil */
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* buat gambar mengisi wadah secara proporsional (crop jika perlu) */
+    .team .pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* responsive: sedikit kurangi tinggi di layar kecil */
+    @media (max-width: 576px) {
+      .team .pic {
+        height: 200px;d
+      }
+    }
+  </style>
+
+  <!-- =======================================================
+  * Template Name: Knight
+  * Template URL: https://bootstrapmade.com/knight-free-bootstrap-theme/
+  * Updated: Oct 16 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">VALJA</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+     
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+       <a href="https://www.tiktok.com/@gafansah"><i class="bi bi-tiktok"></i></a>
+        <a href="https://www.instagram.com/jaaaasukee/?next=%2F" class="instagram"><i class="bi bi-instagram"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container text-center">
+        <div class="row justify-content-center" data-aos="zoom-out">
+          <div class="col-lg-8">
+            <img src="assets/img/ValjaNoback.png" alt="" class="img-fluid mb-3">
+            <h2>Welcome To Valja</h2>
+            <p>Aloha Kami Valja, Kami menyediakan pakaian yang mungkin anda akan suka dengan bahan yang bagus, Awet, Tahan lama, Seperti moto kami yaitu TIMELESS</p>
+            <a href="#about" class="btn-get-started">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Tentang Valja</h2>
+        <p>Valja adalah dedikasi kami pada mode yang berjiwa dan lestari. Kami percaya bahwa pakaian terbaik adalah yang memiliki kisah dan dapat menemani perjalanan hidup Anda.
+
+Kami menolak fast fashion. Kami berinvestasi pada kualitas bahan tertinggi dan desain abadi yang dibuat dengan etika. Setiap garmen Valja adalah sebuah janji: keanggunan yang bertanggung jawab, kenyamanan yang mendalam, dan piece yang akan Anda wariskan, bukan buang.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <img src="assets/img/about.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-6 content">
+            <h3>Hal yang anda dapat di toko kami</h3>
+            <p class="fst-italic">
+              Inilah hal yang akan anda dapat jika berbelanja di toko Kami
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>Pakaian berbahan bagus</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Kondisi barang yang sangat baik dan tidak lecak</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Keramahan pegawai dan tempat yang bersih</span></li>
+            </ul>
+            <p>
+              Kami berkomitmen untuk memberikan pengalaman berbelanja yang tak terlupakan, di setiap jahitan dan detail produk kami.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/Kolep1.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/Kolep2.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/kolep3png.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/kolep4.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Keunggulan Valja</h2>
+        <p>TIMELESS</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="card">
+              <img src="assets/img/card1.png" alt=" class="img-fluid">
+              <div class="card-body">
+                <h3><a href="#" class="stretched-link">Valja hoodie design</a></h3>
+                <div class="card-content">
+                  <p>Desaign ini adalah salah satu contoh hoodie valja</p>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Card Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="card">
+              <img src="assets/img/card2.png" alt="" class="img-fluid">
+              <div class="card-body">
+                <h3><a href="#" class="stretched-link">Valja hoodie design</a></h3>
+                <div class="card-content">
+                  <p>Desaign ini adalah salah satu contoh hoodie valja</p>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Card Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="card">
+              <img src="assets/img/card3.png" alt="" class="img-fluid">
+              <div class="card-body">
+                <h3><a href="#" class="stretched-link">Valja hoodie design</a></h3>
+                <div class="card-content">
+                  <p>Desaign ini adalah salah satu contoh hoodie valja</p>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Card Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Services Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <div class="container">
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-9 text-center text-xl-start">
+            <h3>Melapor</h3>
+            <p>Anda bisa melapor jika ada kendala atau sebuah bug di website Kami</p>
+          </div>
+          <div class="col-xl-3 cta-btn-container text-center">
+            <a class="cta-btn align-middle" href="#">Melapor</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>Kita menyediakan pakaian yang nyaman untuk Kalian dan memiliki bahan yang terbaik menurut Kami, Dan Kami akan melayani Pelanggan sebaik baiknya</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-briefcase"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Kinerja Kerja</a></h4>
+                <p class="description">Kinerja Valja benar-benar luar biasa—hasilnya selalu melampaui ekspektasi.</p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-card-checklist"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Pengalaman Berbelanja</a></h4>
+                <p class="description">Pengalaman bersama Valja selalu menyenangkan—penuh kualitas, gaya, dan kepuasan.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-bar-chart"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Statistik Kami</a></h4>
+                <p class="description">Kepuasan 98% · Proyek tepat waktu 96% · Ulasan 4.9/5 · 500+ klien · Kualitas 99%</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-binoculars"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Label kami</a></h4>
+                <p class="description">label yang memadukan gaya elegan, kualitas tinggi, dan kepercayaan dalam setiap detail karyanya</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-brightness-high"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Ramah Lingkungan</a></h4>
+                <p class="description">Valja berkomitmen menghadirkan produk berkualitas tinggi yang ramah lingkungan—dirancang dengan kesadaran untuk menjaga bumi, tanpa meninggalkan jejak yang mencemari dunia.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-calendar4-week"></i></div>
+              <div>
+                <h4 class="title"><a href="service-details.html" class="stretched-link">Event</a></h4>
+                <p class="description">Setiap bulan, Valja menghadirkan event istimewa penuh gaya dan makna</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section dark-background">
+
+      <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                <h3>Saul Goodman</h3>
+                <h4>(Pengacara. Konsultan Style Tidak Resmi.)</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>"Dengar baik-baik, saya telah melihat banyak hal. Saya tahu mana yang asli dan mana yang tiruan. Dan dalam bisnis penampilan—yang mana, mari kita akui, adalah 90% dari bisnis apa pun—Valja adalah winning ticket Anda.
+
+Sebagai seorang profesional yang bekerja keras (dan kadang-kadang harus bernegosiasi sedikit di luar buku), saya butuh pakaian yang berteriak 'Kepercayaan Diri!' bahkan sebelum saya membuka mulut. Pakaian saya harus terlihat mahal, pas sempurna, dan, yang terpenting, membuat saya terlihat andal</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                <h3>Sara Wilsson</h3>
+                <h4>Designer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Sebagai seorang desainer, mata saya otomatis mencari detail: konstruksi jahitan, jatuhnya bahan, dan bagaimana sebuah potongan dapat berbicara tanpa kata. Jujur, banyak platform fashion online yang gagal dalam standar ini.
+
+Namun, Valja adalah pengecualian yang menyenangkan.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                <h3>Jena Karlis</h3>
+                <h4>Store Owner</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Sebagai pemilik toko, saya bukan hanya menjual produk; saya menjual kepercayaan. Pilihan supplier dan merek yang saya masukkan ke toko saya haruslah mencerminkan standar kualitas yang tinggi, karena reputasi saya bergantung pada kepuasan pelanggan.
+
+Saya telah memilih untuk menjalin kerja sama dengan Valja karena satu alasan utama: Konsistensi Mutu yang Luar Biasa</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                <h3>Matt Brandon</h3>
+                <h4>Freelancer</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Sebagai freelancer, satu hari saya mungkin harus rapat formal dengan klien di kafe, dan hari berikutnya saya bekerja dari rumah, lalu sorenya langsung presentasi mendadak. Intinya, saya butuh pakaian yang fleksibel, nyaman, dan langsung terlihat profesional tanpa banyak usaha.
+
+Inilah mengapa saya terjebak (dalam artian positif!) dengan Valja.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                <h3>John Larson</h3>
+                <h4>Entrepreneur</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Dalam dunia startup dan bisnis, waktu adalah mata uang, dan kesan pertama adalah segalanya. Saya, sebagai seorang entrepreneur, sering berpindah-pindah dari meeting investor, ke sesi brainstorming santai, hingga acara pitching penting. Saya butuh pakaian yang sefleksibel jadwal saya, tetapi selalu terlihat tajam dan kredibel.
+
+Inilah mengapa Valja menjadi partner andalan saya.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Membercard</h2>
+        <p>Sudah saatnya Anda mendapatkan perlakuan istimewa. Tunjukkan Membercard Valja Anda dan buka kunci potongan harga ekstra, poin reward yang berlipat ganda, dan undangan eksklusif ke acara private launching. Jadilah yang pertama tahu, yang pertama punya, dan yang paling hemat.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="pricing-item">
+              <h3>Sahabat Valja</h3>
+              <h4><sup>Rp</sup>0<span>(Otomatis setelah total belanja Rp 500.000)</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Akses Komunitas: Sudah bisa mengumpulkan poin reward.</span></li>
+                <li><i class="bi bi-check"></i> <span>Gratis Pendaftaran: Tidak ada biaya di awal, risiko nol bagi pelanggan.</span></li>
+                <li><i class="bi bi-check"></i> <span>Potensi Upgrade: Mendorong pelanggan belanja lebih banyak untuk naik tingkat.</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>Manfaat Terbatas: Hanya diskon ulang tahun dan poin dasar.</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>Tidak Ada Diskon Tetap: Tidak ada pengurangan harga otomatis saat checkout</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>VIP</h3>
+              <h4><sup>Rp</sup>Rp 100.000 - Rp 150.000<span> / Tahun</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Diskon Tetap (5%): Nilai yang jelas dan konsisten pada setiap transaksi.</span></li>
+                <li><i class="bi bi-check"></i> <span>kses Awal (Pre-Sale): Mampu membeli item populer sebelum kehabisan stok.</span></li>
+                <li><i class="bi bi-check"></i> <span>Tingkat Menengah Ideal: Menarik pelanggan yang belanja secara rutin tetapi sensitif terhadap biaya keanggotaan tinggi.</span></li>
+                <li><i class="bi bi-check"></i> <span>Poin Lebih Cepat: Poin reward dua kali lipat, mempercepat penukaran voucher.</span></li>
+                <li><i class="bi bi-check"></i> <span>Gratis Ongkir Bulanan</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="pricing-item">
+              <h3>VVIP</h3>
+              <h4><sup>Rp</sup>Rp 300.000 - Rp 500.000<span> / Tahun</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Diskon Tertinggi & Tetap</span></li>
+                <li><i class="bi bi-check"></i> <span>Gratis Ongkir Tanpa Batas</span></li>
+                <li><i class="bi bi-check"></i> <span>Akses Eksklusif 48 Jam</span></li>
+                <li><i class="bi bi-check"></i> <span>Layanan Personal Stylist</span></li>
+                <li><i class="bi bi-check"></i> <span>Hadiah Ulang Tahun Premium & Anniversary</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Pertanyaan yang sering di ucapkan</h2>
+        <p>Berikut adalah pertanyaan yang sering di tanyakan oleh pelanggan kami</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>Apakah biaya keanggotaan VIP (Rp 100K/tahun) dan VVIP (Rp 300K/tahun) benar-benar sepadan dengan nilainya?</h3>
+                <div class="faq-content">
+                  <p>Tentu saja! Biaya ini adalah investasi kecil yang akan kembali berkali-kali lipat. Misalnya, jika Anda rutin belanja dan memiliki kartu VVIP, diskon tetap 10% dan keuntungan Gratis Ongkir Tanpa Batas akan segera menutup biaya tahunan tersebut, ditambah lagi dengan poin reward dan akses eksklusif yang tak ternilai harganya. Ini adalah penghematan jangka panjang yang cerdas.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Bagaimana saya bisa yakin dengan kualitas bahan dan ukuran pakaian Valja saat berbelanja online?</h3>
+                <div class="faq-content">
+                  <p>Kami memahami keraguan Anda! Valja menjamin kualitas premium melalui tiga langkah utama: 1) Setiap produk memiliki Deskripsi Material yang Akurat (misalnya: Premium Cotton Blend, Japanese Twill), bukan hanya perkiraan. 2) Kami menyediakan Panduan Ukuran Detail yang mencakup lingkar dada, panjang lengan, dan fit model. 3) Kami menawarkan Garansi Penukaran jika ukuran atau kualitas finishing tidak sesuai dengan deskripsi yang dijanjikan di website. Kami berinvestasi pada kualitas agar Anda bisa berbelanja tanpa khawatir.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Bagaimana cara Valja memastikan koleksinya selalu up-to-date dan sesuai dengan tren global terkini?</h3>
+                <div class="faq-content">
+                  <p>Tim kurator Valja bekerja secara aktif untuk menganalisis tren runway global dan kebutuhan pasar lokal. Kami tidak hanya mengikuti tren, tetapi kami menyesuaikannya agar setiap koleksi tetap timeless (abadi) namun dengan sentuhan modern. Kami pastikan item yang kami luncurkan mudah di-mix and match, sehingga upgrade gaya Anda selalu terasa segar dan relevan.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="faq-container">
+
+              <div class="faq-item">
+                <h3>Bagaimana cara terbaik merawat pakaian Valja agar kualitasnya awet dan tahan lama?</h3>
+                <div class="faq-content">
+                  <p>Kami selalu menyarankan Anda untuk mengikuti label perawatan yang terpasang pada setiap produk, karena instruksi dapat bervariasi tergantung jenis bahan. Secara umum, hindari pengeringan dengan mesin suhu tinggi, gunakan deterjen lembut, dan balikkan pakaian sebelum dicuci untuk melindungi warna. Perawatan yang tepat adalah kunci untuk memastikan item Valja Anda tetap terlihat seperti baru untuk waktu yang lama.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Apakah koleksi Valja dirancang agar cocok untuk berbagai bentuk tubuh, atau lebih menargetkan tipe tubuh tertentu?</h3>
+                <div class="faq-content">
+                  <p>Valja berkomitmen pada inklusi style. Kami merancang pakaian dengan cutting yang fleksibel dan fit yang cenderung lebih longgar (relaxed fit) atau dengan detail yang dapat disesuaikan (seperti karet pinggang, tali serut, atau bahan stretchy). Kami selalu berusaha menghadirkan koleksi yang membuat semua bentuk tubuh merasa percaya diri dan nyaman, tidak hanya satu tipe saja. Selalu cek Panduan Ukuran dan deskripsi fit di setiap produk!</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Item favorit saya sering cepat sold out! Apakah Valja akan restock produk best-seller atau item edisi terbatas?</h3>
+                <div class="faq-content">
+                  <p>Kami selalu berupaya memastikan item best-seller kami di-restock sesegera mungkin karena permintaan yang tinggi. Untuk item edisi terbatas atau koleksi kolaborasi, restock mungkin tidak selalu dilakukan untuk menjaga eksklusivitas. Kami sarankan Anda menekan tombol 'Notify Me' pada produk yang habis. Kami akan mengirimkan email atau notifikasi instan begitu item tersebut kembali tersedia di Valja.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+      <div class="site-section slider-team-wrap">
+        <div class="container">
+
+          <div class="slider-nav d-flex justify-content-end mb-3">
+            <a href="#" class="js-prev js-custom-prev"><i class="bi bi-arrow-left-short"></i></a>
+            <a href="#" class="js-next js-custom-next"><i class="bi bi-arrow-right-short"></i></a>
+          </div>
+
+          <div class="swiper init-swiper" data-aos="fade-up" data-aos-delay="100">
+            <script type="application/json" class="swiper-config">
+              {
+                "loop": true,
+                "speed": 600,
+                "autoplay": {
+                  "delay": 5000
+                },
+                "slidesPerView": "1",
+                "pagination": {
+                  "el": ".swiper-pagination",
+                  "type": "bullets",
+                  "clickable": true
+                },
+                "navigation": {
+                  "nextEl": ".js-custom-next",
+                  "prevEl": ".js-custom-prev"
+                },
+                "breakpoints": {
+                  "640": {
+                    "slidesPerView": 2,
+                    "spaceBetween": 30
+                  },
+                  "768": {
+                    "slidesPerView": 3,
+                    "spaceBetween": 30
+                  },
+                  "1200": {
+                    "slidesPerView": 3,
+                    "spaceBetween": 30
+                  }
+                }
+              }
+            </script>
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="team">
+                  <div class="pic">
+                    <img src="assets/img/team/team-1.jpg" alt="Image" class="img-fluid">
+                  </div>
+                  <h3 clas="">
+                    <a href="#"><span class="">Raja</span> Riski</a>
+                  </h3>
+                  <span class="d-block position">Owner of Valja, CEO</span>
+                  <p>
+                    Jadilah Manusia yang berharga dan bermanfaat bagi orang lain
+                  </p>
+                  <p class="mb-0">
+                    <a href="#" class="more dark">Learn More <span class="bi bi-arrow-right-short"></span></a>
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="team">
+                  <div class="pic">
+                    <img src="assets/img/team/windah.jpg" alt="Image" class="img-fluid">
+                  </div>
+                  <h3 clas="">
+                    <a href="#"><span class="">Windah</span> Basudara</a>
+                  </h3>
+                  <span class="d-block position">Manager, Streamer, Team.</span>
+                  <p>
+                    Hidup seperti game, Jika kalah terus lah coba lagi
+                  </p>
+                  <p class="mb-0">
+                    <a href="#" class="more dark">Learn More <span class="bi bi-arrow-right-short"></span></a>
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="team">
+                  <div class="pic">
+                    <img src="assets/img/team/kairikumarjpg.jpg" alt="Image" class="img-fluid">
+                  </div>
+                  <h3 clas="">
+                    <a href="#"><span class="">Kairi</span> Kumar</a>
+                  </h3>
+                  <span class="d-block position">Crew, Manager, Team.</span>
+                  <p>
+                    Jangan pernah menyerah sebelum mencoba, lebih baik gagal dan dapat pengalaman dari pada diam dan tidak dapat apa apa
+                  </p>
+                  <p class="mb-0">
+                    <a href="#" class="more dark">Learn More <span class="bi bi-arrow-right-short"></span></a>
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="team">
+                  <div class="pic">
+                    <img src="assets/img/team/Aiman.jpg" alt="Image" class="img-fluid">
+                  </div>
+                  <h3 clas="">
+                    <a href="#"><span class="">Muhammad</span> Aiman</a>
+                  </h3>
+                  <span class="d-block position">CEO, Founder, Atty.</span>
+                  <p>
+                    Teruslah berkarya dan berinovasi tanpa batasan
+                  </p>
+                  <p class="mb-0">
+                    <a href="#" class="more dark">Learn More <span class="bi bi-arrow-right-short"></span></a>
+                  </p>
+                </div>
+              </div>
+              <!-- <div class="swiper-slide"></div> -->
+            </div>
+          </div>
+        </div>
+        <!-- /.container -->
+      </div>
+    </section><!-- /Team Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Anda bisa menghubungi Kami untuk menanyakan seuatu atau meminta bantuan</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="mb-4" data-aos="fade-up" data-aos-delay="200">
+<iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.9230425316878!2d106.88709307503926!3d-6.403916193586774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69eb3e0da751cb%3A0xd371bbdb84ca322e!2sSMK%20FORWARD%20NUSANTARA!5e0!3m2!1sid!2sid!4v1762913623963!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>Tapos, Depok, Kedayu</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+62 896 0166 2305</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>rajariski331@gmail.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">Valja</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Kedayu</p>
+            <p>Depok, Tapos</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+62 896 0166 2305</span></p>
+            <p><strong>Email:</strong> <span>rajariski331@gmail.com</span></p>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Web Design</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Web Development</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Product Management</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Marketing</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4>Ikuti Kami</h4>
+          <p>Ikuti kami supaya tidak tertinggal promo dan event yang akan Kita adakan</p>
+          <div class="social-links d-flex">
+            <a href="https://www.instagram.com/jaaaasukee/"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@gafansah"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Knight</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
